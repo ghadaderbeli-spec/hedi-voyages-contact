@@ -1,0 +1,192 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f9fc;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(to right, #0099cc, #00c6a7);
+  color: white;
+  text-align: center;
+  padding: 30px 10px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 36px;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 40px;
+}
+
+.contact-info,
+.contact-form {
+  background: white;
+  padding: 25px;
+  width: 45%;
+  min-width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-info h2,
+.contact-form h2 {
+  color: #0099cc;
+}
+
+.contact-info a {
+  color: #0099cc;
+  text-decoration: none;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.contact-form textarea {
+  height: 120px;
+  resize: none;
+}
+
+.contact-form button {
+  background-color: #00c6a7;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.contact-form button:hover {
+  background-color: #0099cc;
+}
+
+.map {
+  padding: 30px;
+  text-align: center;
+}
+
+.map iframe {
+  width: 90%;
+  height: 300px;
+  border: none;
+  border-radius: 10px;
+}
+
+footer {
+  background-color: #0099cc;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f9fc;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(to right, #0099cc, #00c6a7);
+  color: white;
+  text-align: center;
+  padding: 30px 10px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 36px;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 40px;
+}
+
+.contact-info,
+.contact-form {
+  background: white;
+  padding: 25px;
+  width: 45%;
+  min-width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-info h2,
+.contact-form h2 {
+  color: #0099cc;
+}
+
+.contact-info a {
+  color: #0099cc;
+  text-decoration: none;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.contact-form textarea {
+  height: 120px;
+  resize: none;
+}
+
+.contact-form button {
+  background-color: #00c6a7;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.contact-form button:hover {
+  background-color: #0099cc;
+}
+
+.map {
+  padding: 30px;
+  text-align: center;
+}
+
+.map iframe {
+  width: 90%;
+  height: 300px;
+  border: none;
+  border-radius: 10px;
+}
+
+footer {
+  background-color: #0099cc;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
